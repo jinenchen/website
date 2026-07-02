@@ -1,0 +1,115 @@
+html{
+    background-image: url(tempimagesky.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: repeat;
+    min-height: 100%;
+}
+
+body{
+    position:absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 275px;
+    max-height: 100%;
+    height: 275px;
+    max-height: 100%;
+    padding-bottom: 64px;
+}
+
+header{
+    position: relative;
+    z-index: 1;
+    margin: auto; 
+    margin-bottom: 0px;
+    max-width: 100%;
+}
+
+header h1{
+    margin-bottom: 0px;
+    font-style: italic;
+    font-size: 64px;
+    color: #fff;
+}
+
+header h1:hover{
+    filter: invert(75%);
+}
+
+header p{
+    margin-top: -12px;
+    font-size: 12px;
+    text-align: right;
+    padding-right: 16px;
+    color: #fff;
+}
+
+a{
+    transition: all 200ms ease;
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover{
+    cursor: pointer;
+    color: #32316d;
+}
+
+hr{
+    border-top: #1f1e52 1px dotted;
+    border-bottom: none;
+}
+
+.navicons {
+    display: block;
+    margin: auto;
+    margin-top: 50px;
+    border-bottom: #ffffff 1px dotted;
+    width: 400px;
+    max-width: 100%;
+    height: 60px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    user-select: none;
+    text-align: center;
+    white-space: nowrap;
+}
+.navicons .icons {
+    display: inline-block;
+    width: 34px;
+}
+.icons img {
+    display: block;
+    margin-top: 4px;
+    width: 32px;
+    max-width: 100%;
+    height: 32px;
+}
+
+.icons a {
+    display: inline-block;
+    margin: auto;
+    margin-top: 3px;
+    font-size: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.quote{
+    display: block;
+    margin: auto;
+    width: 275px;
+    max-width: 100%;
+    text-align: center;
+    margin-top: 64px;
+    color: #fff;
+}
+
+.quote p{
+    font-style: italic;
+    font-size: 16px;
+}
