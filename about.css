@@ -1,0 +1,320 @@
+@keyframes fadein {
+    0% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+@keyframes bounce {
+    0% {
+        transform: translateY(0px) scale(1,1);
+    }
+    20% {
+        transform: translateY(3px) scale(1.2,0.8);
+    }
+    40% {
+        transform: translateY(-4px) scale(0.8,1.1);
+    }
+    60% {
+        transform: translateY(-6px) scale(0.9,1);
+    }
+    80% {
+        transform: translateY(-2px) scale(1,1);
+    }
+}
+@keyframes pop {
+    0% {
+        scale: 0%;
+    }
+    100% {
+        scale: 100%;
+        opacity: 100%;
+    }
+}
+
+html{
+    background-image: url(tempimagesky.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: repeat;
+    min-height: 100%;
+}
+
+body{
+    position:absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 500px;
+    max-height: 100%;
+    height: 500px;
+    max-height: 100%;
+    padding-bottom: 64px;
+    animation: fadein 1000ms ease-in;
+    overflow: hidden;
+}
+
+a{
+    transition: all 200ms ease;
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover{
+    cursor: pointer;
+    color: #32316d;
+}
+
+hr{
+    border-top: #1f1e52 1px dotted;
+    border-bottom: none;
+}
+
+.navicons {
+    display: block;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 99;
+    margin: auto;
+    margin-top: 0px;
+    border: none;
+    width: 400px;
+    max-width: 100%;
+    height: 60px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    user-select: none;
+    text-align: center;
+    white-space: nowrap;
+}
+.navicons .icons {
+    display: inline-block;
+    width: 34px;
+}
+.icons img {
+    display: block;
+    animation-duration: 640ms;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-fill-mode: none;
+    transition: all 200ms ease;
+    margin-top: 4px;
+    
+    width: 32px;
+    max-width: 100%;
+    height: 32px;
+    
+    object-fit: contain; 
+}
+.icons img:hover {
+    animation-name: bounce;
+}
+.icons img:active {
+    filter: opacity(10%);
+}
+.icons a {
+    display: inline-block;
+    margin: auto;
+    margin-top: 3px;
+    font-size: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.icons a:hover {
+    cursor: pointer;
+    color: #6cbfd9;
+}
+
+#about {
+    display: block;
+    position: absolute;
+    animation: pop 600ms 0ms forward ease;
+    width: 300px;
+    max-width: 100%;
+    height:280px;
+    max-height: 100%;
+    animation: pop 600ms 0ms forwards ease;
+    left: 300px;
+    
+}
+
+#credits {
+    display: block;
+    position: absolute;
+    animation: pop 600ms 0ms forward ease;
+    width: 300px;
+    max-width: 100%;
+    height:280px;
+    max-height: 100%;
+    animation: pop 600ms 0ms forwards ease;
+    top: 300px;
+    left: 80px;
+}
+
+#welcome {
+    display: block;
+    position: absolute;
+    animation: pop 600ms 0ms forward ease;
+    width: 300px;
+    max-width: 100%;
+    height:280px;
+    max-height: 100%;
+    animation: pop 600ms 0ms forwards ease;
+    right: 300px;
+}
+
+.window{
+    position: absolute;
+    margin: auto;
+    border-top: 3px solid #fefefe;
+    border-bottom: 3px solid #4d4d4d;
+    border-left: 3px solid #3f3f3f;
+    border-right: 3px solid #e5e5e5;
+    border-radius: 3px;
+    font-size: 16px;
+    background: #c5c5c5;
+    color: #000;
+}
+
+.windowheader {
+    cursor: default;
+    height: 24px;
+    user-select: none;
+    text-align: left;
+    background-image: linear-gradient(to right, #5e65a7, #b7bcf1)
+}
+
+.windowheader p {
+    display: inline-block;
+    margin-top: 6px;
+    margin-left: 4px;
+    font-weight: bolder;
+    font-size: 10px;
+    font-family: 'Trebuchet Ms', sans-serif;
+}
+.headerbutton {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 0px;
+    margin-right: 4px;
+    width: 56px;
+    height: 24px;
+    user-select: none;
+    text-align: right;
+}
+.headerbutton button {
+    display: inline-block;
+    margin-top: 3px;
+    margin-left: -6px;
+    border-top: 2px solid #fefefe;
+    border-right: 2px solid #4d4d4d;
+    border-bottom: 2px solid #3f3f3f;
+    border-left: 2px solid #e5e5e5;
+    background-color: #c5c5c5;
+    padding: 0;
+    width: 18px;
+    height: 18px;
+    font-size: 8px;
+    font-family: 'MS Sans Serif', Arial;
+    text-decoration: none;
+}
+.headerbutton button:hover {
+    filter: brightness(110%);
+    cursor: default;
+}
+.headerbutton button:active {
+    border-top: 1px inset #3f3f3f;
+    border-right: 1px inset #e5e5e5;
+    border-bottom: 1px inset #fefefe;
+    border-left: 1px inset #4d4d4d;
+}
+.headerbutton button:disabled {
+    color: #9a9a9a;
+    text-shadow: 1px 1px 0 #eeeeee;
+}
+.headerbutton button:focus {
+    outline: 1px dotted #000000;
+    outline-offset: -3px; 
+}
+.headerbutton a:focus {
+    text-decoration: none;
+}
+
+.text {
+    margin: auto;
+    margin-top: 6px;
+    border-top: 1px inset #3f3f3f;
+    border-right: 1px inset #e5e5e5;
+    border-bottom: 1px inset #fefefe;
+    border-left: 1px inset #4d4d4d;
+    background-color: white;
+    width: 96%;
+    height: 83%;
+    overflow-y: auto;
+    scrollbar-color: #fefefe #c5c5c5;
+    scrollbar-width: thin;
+}
+.text p {
+    margin-top: 6px;
+    margin-right: 4px;
+    margin-left: 4px;
+    font-size: 12px;
+    text-align: left;
+    color: #000;
+}
+
+@media screen and (width < 1080px) {
+    body {
+        display: block;
+        position: relative;
+        top: 2vh;
+        margin: auto;
+        width: 400px;
+        max-width: 100%;
+        height: 100%;
+        text-align: center;
+    }
+      #about {
+        display: inline-block;
+        position: relative;
+        margin-top: 12px;
+    }
+    #credits {
+        display: inline-block;
+        position: relative;
+        margin-top: 12px;
+    }
+    #welcome {
+        display: inline-block;
+        position: relative;
+        margin-top: 12px;
+    }
+}
+
+.statusbar {
+    position: absolute;
+    right: 0;
+    bottom: 4px;
+    left: 0;
+    margin: auto;
+    border-top: 1px inset #3f3f3f;
+    border-right: 1px inset #e5e5e5;
+    border-bottom: 1px inset #fefefe;
+    border-left: 1px inset #4d4d4d;
+    width: 96%;
+    height: 12px;
+    user-select: none;
+}
+.statusbar p {
+    margin: auto;
+    margin-right: 4px;
+    font-size: 10px;
+    text-align: right;
+}

@@ -1,0 +1,194 @@
+html{
+    background-image: url(tempimagesky.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: repeat;
+    min-height: 100%;
+}
+
+body{
+    position:absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 275px;
+    max-height: 100%;
+    height: 275px;
+    max-height: 100%;
+    padding-bottom: 150px;
+}
+
+header{
+    position: relative;
+    z-index: 1;
+    margin: auto; 
+    margin-bottom: 0px;
+    max-width: 100%;
+}
+
+header h1{
+    margin-bottom: 0px;
+    font-style: italic;
+    font-size: 64px;
+    color: #fff;
+}
+
+header h1:hover{
+    filter: invert(75%);
+}
+
+header p{
+    margin-top: -12px;
+    font-size: 12px;
+    text-align: right;
+    padding-right: 16px;
+    color: #fff;
+}
+
+a{
+    transition: all 200ms ease;
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover{
+    cursor: pointer;
+    color: #32316d;
+}
+
+hr{
+    border-top: #1f1e52 1px dotted;
+    border-bottom: none;
+}
+
+@keyframes fadein {
+    0% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+@keyframes bounce {
+    0% {
+        transform: translateY(0px) scale(1,1);
+    }
+    20% {
+        transform: translateY(3px) scale(1.2,0.8);
+    }
+    40% {
+        transform: translateY(-4px) scale(0.8,1.1);
+    }
+    60% {
+        transform: translateY(-6px) scale(0.9,1);
+    }
+    80% {
+        transform: translateY(-2px) scale(1,1);
+    }
+}
+@keyframes pop {
+    0% {
+        scale: 0%;
+    }
+    100% {
+        scale: 100%;
+        opacity: 100%;
+    }
+}
+
+.navicons {
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    border-bottom: #ffffff 1px dotted;
+    width: 400px;
+    max-width: 100%;
+    height: 60px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    user-select: none;
+    text-align: center;
+    white-space: nowrap;
+}
+.navicons .icons {
+    display: inline-block;
+    width: 34px;
+}
+.icons img {
+    display: block;
+    animation-duration: 640ms;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-fill-mode: none;
+    transition: all 200ms ease;
+    margin-top: 4px;
+    
+    width: 32px;
+    max-width: 100%;
+    height: 32px;
+    
+    object-fit: contain; 
+}
+
+
+.icons img:hover {
+    animation-name: bounce;
+}
+.icons img:active {
+    filter: opacity(10%);
+}
+.icons a {
+    display: inline-block;
+    margin: auto;
+    margin-top: 3px;
+    font-size: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.icons a:hover {
+    cursor: pointer;
+    color: #6cbfd9;
+}
+.quote{
+    display: block;
+    margin: auto;
+    width: 275px;
+    max-width: 100%;
+    text-align: center;
+    margin-top: 16px;
+    color: #fff;
+}
+
+.quote p{
+    font-style: italic;
+    font-size: 16px;
+}
+
+.landingimage {
+    position: relative;
+    z-index: -1;
+    margin: auto;
+    width: 200px;
+    max-width: 100%;
+    height: 150px;
+    max-height: 90vw;
+    text-align: center;
+}
+.landingimage img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 0;
+    margin: auto;
+    image-rendering: auto;
+    width: 200px;
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+}

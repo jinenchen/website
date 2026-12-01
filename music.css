@@ -1,0 +1,353 @@
+/* =========================================
+   1. FONTS & VARIABLES
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap');
+
+@font-face {
+    font-family: 'Gioviale';
+    src: url('https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap');
+}
+
+:root {
+    --bg-nav: rgba(255, 207, 232, 0.9);
+    --border: 2px solid white;
+    --h1-color: #ffffb9;
+    --bg-buttons: #ff98cd;
+    --bg-win: #fffbfb;
+    --bg-win-header: #30208b;
+    --color-header: #000988;
+}
+
+::selection {
+    background: var(--bg-buttons);
+    color: #FFFFFF;
+}
+
+/* =========================================
+   2. BASE STYLES & BACKGROUND
+========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background-image: url("tempimagesky.jpg"); 
+    background-position: center center;
+    background-size: cover;
+    background-repeat: repeat;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Fantasy', monospace;
+    line-height: 1.4;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-size: small;
+    color: rgba(0, 0, 0, 0.8);
+    overflow-x: hidden;
+    padding-bottom: 50px; 
+}
+
+a {
+    transition: all 200ms ease;
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    cursor: var(--cursor-pointer);
+    color: #32316d;
+}
+
+hr {
+    border-top: #1f1e52 1px dotted;
+    border-bottom: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================================
+   3. ANIMATIONS
+========================================= */
+@keyframes fadein {
+    0% { opacity: 0%; }
+    100% { opacity: 100%; }
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0px) scale(1,1); }
+    20% { transform: translateY(3px) scale(1.2,0.8); }
+    40% { transform: translateY(-4px) scale(0.8,1.1); }
+    60% { transform: translateY(-6px) scale(0.9,1); }
+    80% { transform: translateY(-2px) scale(1,1); }
+}
+
+@keyframes pop {
+    0% { scale: 0%; }
+    100% { scale: 100%; opacity: 100%; }
+}
+
+/* =========================================
+   4. YOUR CUSTOM BOTTOM NAVIGATION
+========================================= */
+.navicons {
+    display: block;
+    margin: auto;
+    margin-top: auto; 
+    border-bottom: #ffffff 1px dotted;
+    width: 400px;
+    max-width: 100%;
+    height: 80px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    user-select: none;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.navicons .icons {
+    display: inline-block;
+    width: 34px;
+    margin: 0;
+}
+
+.icons img {
+    display: block;
+    margin: auto;
+    animation-duration: 640ms;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-fill-mode: none;
+    transition: all 200ms ease;
+    margin-top: 4px;
+    width: 32px;
+    max-width: 100%;
+    height: 32px;
+    object-fit: contain; 
+}
+
+.icons img:hover {
+    animation-name: bounce;
+    cursor: var(--cursor-pointer);
+}
+
+.icons img:active {
+    filter: opacity(10%);
+}
+
+.icons a {
+    display: block;
+    margin-top: 3px;
+    font-size: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.icons a:hover {
+    cursor: var(--cursor-pointer);
+    color: #6cbfd9;
+}
+
+/* =========================================
+   5. MAIN LAYOUT (THE GRID)
+========================================= */
+.container {
+    max-width: 1050px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 250px; /* 2 Columns */
+    gap: 25px;
+    flex: 1;
+}
+
+/* =========================================
+   6. WINDOW COMPONENTS
+========================================= */
+.window {
+    background: var(--bg-win);
+    border: var(--border); 
+    box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.window-header {
+    background: var(--bg-win-header);
+    color: white;
+    padding: 6px 12px;
+    font-size: small;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.window-header span {
+    font-size: smaller;
+    background: white;
+    color: var(--color-header);
+    width: 40%;
+    padding: 0 5px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+.window-content {
+    padding: 10px;
+    min-height: 0;
+    text-align: left;
+}
+
+.chat {
+    max-height: 330px;
+    overflow-y: auto;
+}
+
+/* =========================================
+   7. MISCELLANEOUS SECTION
+========================================= */
+.misc {
+    background-image: linear-gradient(rgba(0, 0, 255, 0.1) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 0, 255, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+}
+
+.misc-box {
+    text-align: center;
+    flex: 1;
+}
+
+.misc-box h2 {
+    font-family: 'Gioviale', 'DotGothic16';
+    color: var(--color-header);
+    text-shadow: 1px 1px 0px black;
+    font-size: 3rem;
+}
+
+.misc-decor {
+    background: url('https://ginder.neocities.org/resources/njz/3chibi.png') no-repeat center center;
+    background-size: contain;
+    height: 450px;
+    margin-top: -130px;
+    margin-left: -100px;
+    aspect-ratio: 1/1;
+    position: absolute;
+    pointer-events: none;
+}
+
+/* =========================================
+   8. CARD BASE (INTRO)
+========================================= */
+.card-base {
+    height: 460px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-size: small;
+    min-height: 0;
+}
+
+.col-izquierda {
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    gap: 10px;
+    padding: 10px;
+    min-height: 0;
+    border: var(--border);
+}
+
+.card-img {
+    background: url('https://ginder.neocities.org/resources/njz/pfphanni.jpg') center center;
+    background-size: cover;
+    border: var(--border);
+    box-shadow: 5px 5px 2px white;
+    aspect-ratio: 1/1;
+    width: 100%;
+}
+
+/* =========================================
+   9. EXTRA BOXES (From your snippet)
+========================================= */
+.header {
+    width: 400px;
+    height: 100px;
+    border: 5px double #6d78ff;
+    border-radius: 10px;
+    margin: 10px auto;
+    background-image: url("checkerboard.png");
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.infobox {
+    width: 400px;
+    height: 500px;
+    border: 5px double #6d78ff;
+    border-radius: 10px;
+    margin: 0 auto 10px auto;
+    background-image: url("bluecheckerboard.png");
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 20px auto;
+    width: 1050px;
+    height: 775px;
+    border: 5px solid #6d78ff;
+    background-image: url("bluestripebg.jpg");
+    border-radius: 5px;
+    border-image: url("bluecloudborder2.png") 4 round; 
+}
+
+/* =========================================
+   10. MOBILE RESPONSIVENESS
+========================================= */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    .card-base {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+    .misc {
+        flex-direction: column;
+    }
+    .misc-decor {
+        display: none;
+    }
+    .main {
+        width: 100%; /* Prevents horizontal scrolling on small screens */
+        height: auto;
+        flex-direction: column;
+    }
+}
